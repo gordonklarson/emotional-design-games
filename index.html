@@ -8,6 +8,17 @@
 <meta property="og:title" content="Emotional Design in Games — Gordon K. Larson">
 <meta property="og:description" content="Emotion is the real game loop. Learn to design it intentionally — and ethically.">
 <meta property="og:type" content="book">
+<meta property="og:image" content="https://gordonklarson.github.io/emotional-design-games/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gordonklarson.github.io/emotional-design-games/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!--
+  GOOGLE ANALYTICS (optional): create a free property at analytics.google.com,
+  replace G-XXXXXXXXXX below with your Measurement ID, then delete these
+  comment markers to activate tracking.
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+-->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -18,6 +29,34 @@
   "isbn": "9798234177339",
   "url": "https://www.amazon.com/dp/B0HMJC98PC",
   "sameAs": "https://www.amazon.com/Emotional-Design-Games-Feeling-Investment/dp/B0HMJC98PC"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is emotional design in games?",
+      "acceptedAnswer": {"@type": "Answer", "text": "It's the deliberate engineering of the feelings players experience — which moments get anchored in memory, how investment builds over a session, and how pacing, feedback, and narrative contract shape what players carry with them after they stop playing."}
+    },
+    {
+      "@type": "Question",
+      "name": "How is Emotional Design in Games different from other game design books?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Most design books teach mechanics first. This one starts where players actually live: emotion. It provides session-level templates, the four conditions for emotional anchoring, and an ethics framework — not just theory about what makes games fun."}
+    },
+    {
+      "@type": "Question",
+      "name": "Who should read Emotional Design in Games?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Game designers who want emotion as a deliberate tool, indie and studio leads fighting player churn, UX and narrative designers, and students of game design looking beyond mechanics-first frameworks."}
+    },
+    {
+      "@type": "Question",
+      "name": "Does the book cover live-service games and monetization?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes — including why FOMO and content acceleration fail, and how emotional depth design is the sustainable answer to the live-service churn problem, with five diagnostic questions to keep engagement ethical."}
+    }
+  ]
 }
 </script>
 <style>
@@ -31,6 +70,11 @@
   a{color:var(--amber)}
   .wrap{max-width:960px;margin:0 auto;padding:0 24px}
   header{padding:88px 0 64px;background:radial-gradient(1200px 500px at 70% -10%,rgba(157,143,255,.25),transparent),radial-gradient(800px 400px at 10% 110%,rgba(255,180,84,.12),transparent)}
+  .hero{display:flex;gap:48px;align-items:center;justify-content:space-between}
+  .hero-text{flex:1;min-width:300px}
+  .hero-cover{flex-shrink:0}
+  .hero-cover img{width:280px;border-radius:8px;box-shadow:0 18px 50px rgba(0,0,0,.55);display:block}
+  @media(max-width:760px){.hero{flex-direction:column-reverse;text-align:left}.hero-cover img{width:220px}}
   .kicker{color:var(--amber);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;margin-bottom:18px}
   h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.15;margin-bottom:18px}
   .subtitle{font-size:1.25rem;color:var(--muted);max-width:640px;margin-bottom:34px}
@@ -57,12 +101,17 @@
 <body>
 
 <header>
-  <div class="wrap sans">
-    <p class="kicker">Gordon K. Larson · 2026</p>
-    <h1>Emotion is the real game loop.</h1>
-    <p class="subtitle"><strong>Emotional Design in Games</strong> shows you how to anchor feeling, build genuine player investment, and make games worth playing — intentionally, and ethically.</p>
-    <a class="btn" href="https://www.amazon.com/dp/B0HMJC98PC" rel="noopener">Get the book on Amazon →</a>
-    <a class="btn ghost" href="#framework">See the framework</a>
+  <div class="wrap sans hero">
+    <div class="hero-text">
+      <p class="kicker">Gordon K. Larson · 2026</p>
+      <h1>Emotion is the real game loop.</h1>
+      <p class="subtitle"><strong>Emotional Design in Games</strong> shows you how to anchor feeling, build genuine player investment, and make games worth playing — intentionally, and ethically.</p>
+      <a class="btn" href="https://www.amazon.com/dp/B0HMJC98PC" rel="noopener">Get the book on Amazon →</a>
+      <a class="btn ghost" href="#framework">See the framework</a>
+    </div>
+    <div class="hero-cover">
+      <img src="cover.jpg" alt="Emotional Design in Games by Gordon K. Larson — book cover" width="280" height="432">
+    </div>
   </div>
 </header>
 
@@ -106,6 +155,53 @@
       <li>UX and interactive writers shaping narrative contracts and pacing</li>
       <li>Students of game design looking past mechanics-first frameworks</li>
     </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Readers &amp; reviewers</h2>
+    <div class="grid sans">
+      <div class="card" style="text-align:center">
+        <p style="color:var(--amber);font-size:1.3rem;letter-spacing:.15em;margin-bottom:10px">★★★★★</p>
+        <h3 style="color:var(--ink)">Be among the first to review</h3>
+        <p>This book is new — your honest review helps other designers find it. It takes two minutes on Amazon.</p>
+        <p style="margin-top:14px"><a href="https://www.amazon.com/dp/B0HMJC98PC#customerReviews" rel="noopener">Write a review →</a></p>
+      </div>
+      <div class="card" style="text-align:center">
+        <h3 style="color:var(--ink)">What you get</h3>
+        <p style="margin-bottom:8px"><strong style="color:var(--ink)">251 pages</strong> of applied frameworks</p>
+        <p style="margin-bottom:8px"><strong style="color:var(--ink)">11 case studies</strong> — from Celeste and Journey to Dark Souls and Diablo Immortal</p>
+        <p><strong style="color:var(--ink)">A working toolkit</strong> — checklists, playtest protocols, and a worked boss drop-off example</p>
+      </div>
+    </div>
+    <!-- When real reviews arrive, add quote cards here, e.g.:
+    <div class="card"><p>“QUOTE”</p><p style="margin-top:10px">— REVIEWER, role</p></div>
+    -->
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <div class="grid sans" style="grid-template-columns:1fr">
+      <div class="card">
+        <h3>What is emotional design in games?</h3>
+        <p>It's the deliberate engineering of the feelings players experience — which moments get anchored in memory, how investment builds over a session, and how pacing, feedback, and narrative contract shape what players carry with them after they stop playing.</p>
+      </div>
+      <div class="card">
+        <h3>How is this book different from other game design books?</h3>
+        <p>Most design books teach mechanics first. This one starts where players actually live: emotion. You get session-level templates, the four conditions for emotional anchoring, and an ethics framework — not just theory about what makes games "fun."</p>
+      </div>
+      <div class="card">
+        <h3>Who should read it?</h3>
+        <p>Game designers who want emotion as a deliberate tool, indie and studio leads fighting player churn, UX and narrative designers, and students of game design looking beyond mechanics-first frameworks.</p>
+      </div>
+      <div class="card">
+        <h3>Does it cover live-service games and monetization?</h3>
+        <p>Yes — including why FOMO and content acceleration fail, and how emotional depth design is the sustainable answer to the live-service churn problem, with five diagnostic questions to keep engagement ethical.</p>
+      </div>
+    </div>
   </div>
 </section>
 
